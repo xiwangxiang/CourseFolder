@@ -1,0 +1,44 @@
+﻿# Windows
+Thumbs.db
+Desktop.ini
+
+# Office temporary files
+~$*
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+
+# VS Code
+.vscode/
+
+# Archives / compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Media files usually too large for GitHub
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.mp3
+*.wav
+
+# Generated folders
+output/
+outputs/
+results/
+temp/
+backup/
+backups/
